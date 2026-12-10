@@ -101,6 +101,10 @@
     .held-by img { width: 100%; height: auto; display: block; border: 1px solid var(--line); }
     .held-text { display: grid; gap: 1.2rem; }
     .held-text p { margin: 0; }
+    .call { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 2rem; align-items: center; max-width: 52rem; }
+    .call img { width: 100%; height: auto; display: block; border: 1px solid var(--line); }
+    .call-text { display: grid; gap: 1rem; justify-items: start; }
+    .call-text .when { font-family: var(--display); font-size: 1.35rem; line-height: 1.3; }
     .paper { background: var(--paper); border-block: 1px solid var(--line); }
     ul.agreements { margin: .4rem 0 0; padding: 0; list-style: none; display: grid; gap: .7rem; }
     ul.agreements li { padding-left: 1.6rem; position: relative; }
@@ -129,6 +133,7 @@
       .hero-text { padding: 2.8rem 16px 3.2rem; }
       .fields { grid-template-columns: 1fr; }
       .held-by { grid-template-columns: 1fr; gap: 1.5rem; padding-inline: 16px; }
+      .call { grid-template-columns: 1fr; gap: 1.5rem; }
     }
   </style>
 </head>
@@ -189,6 +194,20 @@
       <p class="soft">Online · 90 minutes</p>
       <p><a class="button" href="https://expansionhealing.setmore.com/classes/1711f97c-7d74-49e0-838c-3d2f52660808">Register</a></p>
       <p><a class="button ghost" href="before/"><span>Before the circle</span>What to expect</a></p>
+    </section>
+
+    <section class="paper" id="call">
+      <div class="shell call">
+        <a href="https://mother-spirit.com/gatherings/open-circle/"><img src="https://mother-spirit.com/assets/gatherings/open-circle-2026-12-13.webp" width="1200" height="800" loading="lazy" alt="Ana Seahawk laughing with her hands on her heart, in a city garden in autumn light, pigeons rising around her"></a>
+        <div class="call-text">
+          <p class="eyebrow">Free, with Mother Spirit</p>
+          <h2>Mother Spirit Community Call</h2>
+          <p class="when">Open Circle · <em>The Wisdom We Gather Along the Way</em><br>Sunday 13 December 2026</p>
+          <p class="times"><strong>17:00–18:30 UTC</strong><br>18:00–19:30 CET · 09:00–10:30 PST</p>
+          <p class="soft">An open call for anyone in the community, new or long-standing, hosted by Ana Seahawk. Free, offered in the spirit of dāna.</p>
+          <a class="button ghost" href="https://mother-spirit.com/gatherings/open-circle/"><span>On mother-spirit.com</span>Details and registration</a>
+        </div>
+      </div>
     </section>
 
     <section class="shell" id="future">
