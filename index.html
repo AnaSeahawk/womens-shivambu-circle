@@ -135,20 +135,38 @@
       .held-by { grid-template-columns: 1fr; gap: 1.5rem; padding-inline: 16px; }
       .call { grid-template-columns: 1fr; gap: 1.5rem; }
     }
+    .expect { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: .4rem; }
+    .expect .button.ghost { margin-top: 0; }
+    .expect-ring { display: block; width: 7.5rem; flex: none; }
+    .ocr { display: block; width: 100%; height: auto; }
+    .ocr-band-out { fill: var(--water); fill-opacity: .07; stroke: var(--line); }
+    .ocr-band-in { fill: var(--wine); fill-opacity: .06; stroke: var(--line); }
+    .ocr-hold { fill: var(--wine); }
+    .ocr-open { fill: var(--paper); stroke: var(--gold); stroke-width: 2; stroke-dasharray: 4 3; }
+    .ocr-seat { fill: var(--water); transition: fill .5s; }
+    [data-seat].is-speaking .ocr-seat { fill: var(--wine); }
+    .ocr-halo { fill: var(--gold); opacity: 0; }
+    .ocr.has-voice .ocr-halo { animation: ocr-halo 1.8s ease-in-out infinite; }
+    @keyframes ocr-halo { 0%, 100% { opacity: .18; } 50% { opacity: .45; } }
+    .ocr .ct-hand rect { fill: var(--gold); stroke: var(--ground); stroke-width: .9; }
+    @media (max-width: 760px) { .expect-ring { width: 6.25rem; } .expect .button.ghost { padding: .8rem 1.1rem; white-space: nowrap; } }
   </style>
 </head>
 <body>
   <header class="hero">
     <div class="hero-text">
       <div class="moons" aria-hidden="true">☾ ◐ ● ◑ ☽</div>
-      <p class="eyebrow">Drop-in circle · Last gathered Friday 11 December</p>
+      <p class="eyebrow">Drop-in circle · online · 90 minutes · US$5</p>
       <p class="tagline">Body Autonomy Through Direct Experience</p>
       <div class="rule" aria-hidden="true"></div>
       <p class="hosts"><span>Hosted by</span><a href="https://anaseahawk.com/">Ana Seahawk</a><br><a href="https://fionagardner.org/">Fiona Gardner</a><br><a href="https://expansionhealing.ca/">Megan Macdonald</a></p>
       <div class="rule" aria-hidden="true"></div>
       <p class="enough">Curiosity is enough.</p>
       <a class="button" href="#future">Hear of the next circle</a>
-      <a class="button ghost" href="before/"><span>Before the circle</span>What to expect</a>
+      <div class="expect">
+        <a class="expect-ring" href="before/" tabindex="-1"><svg class="ocr" data-circle-turn data-r="140" data-inward="60" viewBox="0 0 400 400" role="img" aria-label="The circle seen from above: the hosts in an inner ring with one seat left open, and the circle all around. A hand goes up, the circle turns to bring that woman to the open seat, and she speaks and returns."><circle class="ocr-band-out" cx="200" cy="200" r="172"/><circle class="ocr-band-in" cx="200" cy="200" r="104"/><defs><clipPath id="ocr-c"><circle cx="200" cy="200" r="46"/></clipPath></defs><image href="assets/centre-moons.webp" x="154" y="154" width="92" height="92" clip-path="url(#ocr-c)"/><circle cx="200" cy="200" r="46" fill="none" stroke="var(--gold)" stroke-opacity=".45" stroke-width="1"/><circle class="ocr-halo" data-halo cx="200" cy="120" r="28"/><circle class="ocr-open" cx="200" cy="120" r="14"/><circle class="ocr-hold" cx="280" cy="200" r="14"/><circle class="ocr-hold" cx="200" cy="280" r="14"/><circle class="ocr-hold" cx="120" cy="200" r="14"/><g data-ring><g data-seat><circle class="ocr-seat" cx="200.0" cy="60.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="247.9" cy="68.4" r="11"/></g><g data-seat><circle class="ocr-seat" cx="290.0" cy="92.8" r="11"/></g><g data-seat><circle class="ocr-seat" cx="321.2" cy="130.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="337.9" cy="175.7" r="11"/></g><g data-seat><circle class="ocr-seat" cx="337.9" cy="224.3" r="11"/></g><g data-seat><circle class="ocr-seat" cx="321.2" cy="270.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="290.0" cy="307.2" r="11"/></g><g data-seat><circle class="ocr-seat" cx="247.9" cy="331.6" r="11"/></g><g data-seat><circle class="ocr-seat" cx="200.0" cy="340.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="152.1" cy="331.6" r="11"/></g><g data-seat><circle class="ocr-seat" cx="110.0" cy="307.2" r="11"/></g><g data-seat><circle class="ocr-seat" cx="78.8" cy="270.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="62.1" cy="224.3" r="11"/></g><g data-seat><circle class="ocr-seat" cx="62.1" cy="175.7" r="11"/></g><g data-seat><circle class="ocr-seat" cx="78.8" cy="130.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="110.0" cy="92.8" r="11"/></g><g data-seat><circle class="ocr-seat" cx="152.1" cy="68.4" r="11"/></g></g></svg></a>
+        <a class="button ghost" href="before/"><span>Before the circle</span>What to expect</a>
+      </div>
     </div>
     <div class="hero-art">
       <h1>Women’s Shivambu Circle</h1>
@@ -160,21 +178,22 @@
       <img src="assets/held-by.jpg" width="1055" height="1319" loading="lazy" alt="Ana Seahawk, Megan Macdonald and Fiona Gardner standing together in sunlit woodland above a stream. Beneath their names: A shared field of conversation, healing, and inner waters.">
       <div class="held-text">
         <p class="eyebrow">Held by</p>
-        <h2>Ana, Megan and Fiona</h2>
+        <h2>Ana, Fiona and Megan</h2>
         <p class="soft">Three women, three paths with the waters, one circle held together. The roles rotate from circle to circle, and each host sits in the circle as a peer.</p>
       </div>
     </section>
 
     <section class="shell">
       <p class="eyebrow">The circle</p>
-      <h2>Shivambu as lived experience.</h2>
-      <p class="soft">A gathering for women to speak carefully and honestly about Shivambu as lived experience. The circle holds questions, discoveries and shared witness while each woman’s experience remains her own.</p>
+      <h2>Śivāmbu as lived experience.</h2>
+      <p class="soft">A gathering for women to speak carefully and honestly about Śivāmbu as lived experience. The circle holds questions, discoveries and shared witness while each woman’s experience remains her own.</p>
     </section>
 
     <section class="paper">
       <div class="shell">
         <p class="eyebrow">How we sit together</p>
         <ul class="agreements">
+          <li>What is shared here stays here.</li>
           <li>No one is required to share.</li>
           <li>No one is required to agree.</li>
           <li>No one is required to know.</li>
@@ -184,26 +203,6 @@
           <li>Every woman remains sovereign in her own body.</li>
         </ul>
         <p class="welcome">Curiosity is welcome. Listening is welcome. Passing is welcome.</p>
-      </div>
-    </section>
-
-    <section class="shell" id="next">
-      <p class="eyebrow">Last gathered</p>
-      <h2>Friday 11 December 2026</h2>
-      <p class="soft">Online · 90 minutes. The next circle is set by Ana, Megan and Fiona together and announced first to the list below.</p>
-    </section>
-
-    <section class="paper" id="call">
-      <div class="shell call">
-        <a href="https://mother-spirit.com/gatherings/open-circle/"><img src="https://mother-spirit.com/assets/gatherings/open-circle-2026-12-13.webp" width="1200" height="800" loading="lazy" alt="Ana Seahawk laughing with her hands on her heart, in a city garden in autumn light, pigeons rising around her"></a>
-        <div class="call-text">
-          <p class="eyebrow">Free, with Mother Spirit</p>
-          <h2>Mother Spirit Community Call</h2>
-          <p class="when">Open Circle · <em>The Wisdom We Gather Along the Way</em><br>Sunday 13 December 2026</p>
-          <p class="times"><strong>17:00–18:30 UTC</strong><br>18:00–19:30 CET · 09:00–10:30 PST</p>
-          <p class="soft">An open call for anyone in the community, new or long-standing, hosted by Ana Seahawk. Free, offered in the spirit of dāna.</p>
-          <a class="button ghost" href="https://mother-spirit.com/gatherings/open-circle/"><span>On mother-spirit.com</span>Details and registration</a>
-        </div>
       </div>
     </section>
 
@@ -219,15 +218,16 @@
           <button class="button" type="submit">Keep me posted</button>
         </div>
       </form>
+      <p class="soft">Mother Spirit also holds a free community call, open to all. <a href="https://mother-spirit.com/gatherings/community-call/">The Community Call on mother-spirit.com&nbsp;→</a></p>
     </section>
   </main>
 
   <footer>
-    <p>Held together by <a href="https://anaseahawk.com/">Ana Seahawk</a>, <a href="https://fionagardner.org/">Fiona Gardner</a> and <a href="https://expansionhealing.ca/">Megan Macdonald</a>.</p>
     <nav aria-label="Connected sites">
       <a href="https://water.mother-spirit.com/">The Water of Life</a>
       <a href="https://mother-spirit.com">Mother Spirit</a>
     </nav>
   </footer>
+  <script src="assets/circle-turn-v1.js" defer></script>
 </body>
 </html>
