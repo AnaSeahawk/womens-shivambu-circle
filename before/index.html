@@ -141,6 +141,23 @@
     .examples { margin: 0; padding: 0; list-style: none; display: grid; gap: .45rem; font-family: var(--display); font-style: italic; font-size: 1.2rem; color: var(--ink); }
     .practice { font-family: var(--display); font-style: italic; font-size: clamp(1.45rem, 3.6vw, 1.85rem); color: var(--wine); line-height: 1.3; text-align: center; }
     .credit { font-style: italic; }
+    h2.centred { text-align: center; }
+    .oc-ring { margin: .4rem auto .6rem; width: min(100%, 24rem); }
+    .ocr { display: block; width: 100%; height: auto; }
+    .ocr-band-out { fill: var(--water); fill-opacity: .07; stroke: var(--line); }
+    .ocr-band-in { fill: var(--wine); fill-opacity: .06; stroke: var(--line); }
+    .ocr-centre { fill: var(--gold); fill-opacity: .55; }
+    .ocr-hold { fill: var(--wine); }
+    .ocr-open { fill: var(--paper); stroke: var(--gold); stroke-width: 1.6; stroke-dasharray: 3 2.5; }
+    .ocr-seat { fill: var(--water); transition: fill .5s; }
+    [data-seat].is-speaking .ocr-seat { fill: var(--wine); }
+    .ocr-halo { fill: var(--gold); opacity: 0; }
+    .ocr.has-voice .ocr-halo { animation: ocr-halo 1.8s ease-in-out infinite; }
+    @keyframes ocr-halo { 0%, 100% { opacity: .18; } 50% { opacity: .45; } }
+    .ocr .ct-hand rect { fill: var(--gold); stroke: var(--ground); stroke-width: .9; }
+    .oc-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 1.1rem; margin-top: .6rem; color: var(--ink-soft); font-size: .9rem; }
+    .oc-legend i { display: inline-block; width: .8em; height: .8em; border-radius: 50%; margin-right: .4em; vertical-align: -.05em; }
+    .k-hold { background: var(--wine); } .k-seat { background: var(--water); } .k-open { border: 1.5px dashed var(--gold); }
   </style>
 </head>
 <body>
@@ -154,6 +171,14 @@
   </header>
 
   <main>
+    <section class="paper"><div class="shell">
+      <h2 class="centred">How the circle is held</h2>
+      <figure class="oc-ring">
+        <svg class="ocr" data-circle-turn data-r="140" data-inward="60" viewBox="0 0 400 400" role="img" aria-label="The circle seen from above: the hosts in an inner ring with one seat left open, and the circle all around. A hand goes up, the circle turns to bring that woman to the open seat, and she speaks and returns."><circle class="ocr-band-out" cx="200" cy="200" r="172"/><circle class="ocr-band-in" cx="200" cy="200" r="104"/><circle class="ocr-centre" cx="200" cy="200" r="34"/><circle class="ocr-halo" data-halo cx="200" cy="120" r="28"/><circle class="ocr-open" cx="200" cy="120" r="14"/><circle class="ocr-hold" cx="280" cy="200" r="14"/><circle class="ocr-hold" cx="200" cy="280" r="14"/><circle class="ocr-hold" cx="120" cy="200" r="14"/><g data-ring><g data-seat><circle class="ocr-seat" cx="200.0" cy="60.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="247.9" cy="68.4" r="11"/></g><g data-seat><circle class="ocr-seat" cx="290.0" cy="92.8" r="11"/></g><g data-seat><circle class="ocr-seat" cx="321.2" cy="130.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="337.9" cy="175.7" r="11"/></g><g data-seat><circle class="ocr-seat" cx="337.9" cy="224.3" r="11"/></g><g data-seat><circle class="ocr-seat" cx="321.2" cy="270.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="290.0" cy="307.2" r="11"/></g><g data-seat><circle class="ocr-seat" cx="247.9" cy="331.6" r="11"/></g><g data-seat><circle class="ocr-seat" cx="200.0" cy="340.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="152.1" cy="331.6" r="11"/></g><g data-seat><circle class="ocr-seat" cx="110.0" cy="307.2" r="11"/></g><g data-seat><circle class="ocr-seat" cx="78.8" cy="270.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="62.1" cy="224.3" r="11"/></g><g data-seat><circle class="ocr-seat" cx="62.1" cy="175.7" r="11"/></g><g data-seat><circle class="ocr-seat" cx="78.8" cy="130.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="110.0" cy="92.8" r="11"/></g><g data-seat><circle class="ocr-seat" cx="152.1" cy="68.4" r="11"/></g></g></svg>
+      </figure>
+      <p class="practice">Speak with intention.<br>Listen with attention.<br>Tend the well-being of the circle.</p>
+    </div></section>
+
     <section class="shell">
       <p class="eyebrow">Who holds the circle</p>
       <h2>Held together, roles rotating.</h2>
@@ -168,15 +193,13 @@
       </dl>
     </section>
 
-    <section class="paper">
-      <div class="shell">
+    <section class="paper"><div class="shell">
         <p class="eyebrow">The one thing asked of everyone</p>
         <h2>Be seen once.</h2>
         <p>In the opening round, each woman turns her camera on for a moment and says her name. After that, the camera can go off. Everything beyond that is a choice: sharing, listening and passing are all welcome.</p>
         <p class="soft">If a camera isn’t possible, write ahead of the circle. <a class="js-write" data-u="anaseahawk" data-d="gmail.com" data-s="Women's Shivambu Circle: camera" hidden>Email Ana&nbsp;→</a></p>
         <p class="soft">What is shared in the circle stays in the circle, so join from somewhere private, where the circle won’t be overheard.</p>
-      </div>
-    </section>
+    </div></section>
 
     <section class="shell">
       <p class="eyebrow">How the circle moves</p>
@@ -205,23 +228,15 @@
       </ol>
     </section>
 
-    <section class="paper">
-      <div class="shell">
-        <p class="eyebrow">Three quiet practices</p>
-        <p class="practice">Speak with intention.<br>Listen with attention.<br>Tend the well-being of the circle.</p>
-      </div>
-    </section>
-
-    <section class="shell">
+    <section class="paper"><div class="shell">
       <p class="eyebrow">Two customs</p>
       <h3>The breath between shares</h3>
       <p>When a woman finishes speaking, the circle takes one quiet breath together before the next voice. No one needs to respond. The breath is the response.</p>
       <h3>Hand or pause</h3>
       <p>A raised hand means a wish to speak; raised hands are called in order. A pause is different. Anyone may type <strong>PAUSE</strong> in the chat at any moment. The guardian names it aloud, the circle takes one breath in silence, and then carries on. No reason is ever needed.</p>
-    </section>
+    </div></section>
 
-    <section class="paper">
-      <div class="shell">
+    <section class="shell">
         <p class="eyebrow">How we sit together</p>
         <ul class="agreements">
           <li>What is shared here stays here.</li>
@@ -234,16 +249,14 @@
           <li>Every woman remains sovereign in her own body.</li>
         </ul>
         <p class="welcome">Curiosity is welcome. Listening is welcome. Passing is welcome.</p>
-      </div>
     </section>
 
-    <section class="shell">
+    <section class="paper"><div class="shell">
       <p class="eyebrow">The next circle</p>
-      <h2>Friday 11 December 2026</h2>
-      <p class="times"><strong>16:30–18:00 UTC</strong><br>17:30–19:00 CET · 08:30–10:00 PST</p>
-      <p class="soft">Online · 90 minutes</p>
-      <p><a class="button" href="https://expansionhealing.setmore.com/classes/1711f97c-7d74-49e0-838c-3d2f52660808">Register</a></p>
-    </section>
+      <h2>Circles are set one at a time.</h2>
+      <p class="soft">Online · 90 minutes. The next date is announced first to the circle’s email list.</p>
+      <p><a class="button" href="../#future">Hear of the next circle</a></p>
+    </div></section>
   </main>
 
   <footer>
@@ -257,5 +270,6 @@
       a.hidden = false;
     });
   </script>
+  <script src="../assets/circle-turn-v1.js" defer></script>
 </body>
 </html>
