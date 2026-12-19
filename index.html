@@ -149,6 +149,8 @@
     .ocr.has-voice .ocr-halo { animation: ocr-halo 1.8s ease-in-out infinite; }
     @keyframes ocr-halo { 0%, 100% { opacity: .18; } 50% { opacity: .45; } }
     .ocr .ct-hand rect { fill: var(--gold); stroke: var(--ground); stroke-width: .9; }
+    .ocr .ct-num circle { fill: var(--wine); stroke: var(--ground); stroke-width: 1.5; }
+    .ocr .ct-num text { fill: var(--ground); font-size: 13px; font-weight: 700; font-family: inherit; }
     @media (max-width: 760px) { .expect-ring { width: 6.25rem; } .expect .button.ghost { padding: .8rem 1.1rem; white-space: nowrap; } }
   </style>
 </head>
@@ -156,7 +158,7 @@
   <header class="hero">
     <div class="hero-text">
       <div class="moons" aria-hidden="true">☾ ◐ ● ◑ ☽</div>
-      <p class="eyebrow">US$5 a seat · online · 90 minutes</p>
+      <p class="eyebrow">Sharing Circle · Paid Seat · US$5 · online · 90 minutes</p>
       <p class="tagline">Body Autonomy Through Direct Experience</p>
       <div class="rule" aria-hidden="true"></div>
       <p class="hosts"><span>Hosted by</span><a href="https://anaseahawk.com/">Ana Seahawk</a><br><a href="https://expansionhealing.ca/">Megan Macdonald</a><br><a href="https://fionagardner.org/">Fiona Gardner</a></p>
@@ -164,7 +166,7 @@
       <p class="enough">Curiosity is enough.</p>
       <a class="button" href="#future">Hear of the next circle</a>
       <div class="expect">
-        <a class="expect-ring" href="before/" tabindex="-1"><svg class="ocr" data-circle-turn data-r="140" data-inward="60" viewBox="0 0 400 400" role="img" aria-label="The circle seen from above: the hosts in an inner ring with one seat left open, and the circle all around. A hand goes up, the circle turns to bring that woman to the open seat, and she speaks and returns."><circle class="ocr-band-out" cx="200" cy="200" r="172"/><circle class="ocr-band-in" cx="200" cy="200" r="104"/><defs><clipPath id="ocr-c"><circle cx="200" cy="200" r="46"/></clipPath></defs><image href="assets/centre-moons.webp" x="154" y="154" width="92" height="92" clip-path="url(#ocr-c)"/><circle cx="200" cy="200" r="46" fill="none" stroke="var(--gold)" stroke-opacity=".45" stroke-width="1"/><circle class="ocr-halo" data-halo cx="200" cy="120" r="28"/><circle class="ocr-open" cx="200" cy="120" r="14"/><circle class="ocr-hold" cx="280" cy="200" r="14"/><circle class="ocr-hold" cx="200" cy="280" r="14"/><circle class="ocr-hold" cx="120" cy="200" r="14"/><g data-ring><g data-seat><circle class="ocr-seat" cx="200.0" cy="60.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="247.9" cy="68.4" r="11"/></g><g data-seat><circle class="ocr-seat" cx="290.0" cy="92.8" r="11"/></g><g data-seat><circle class="ocr-seat" cx="321.2" cy="130.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="337.9" cy="175.7" r="11"/></g><g data-seat><circle class="ocr-seat" cx="337.9" cy="224.3" r="11"/></g><g data-seat><circle class="ocr-seat" cx="321.2" cy="270.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="290.0" cy="307.2" r="11"/></g><g data-seat><circle class="ocr-seat" cx="247.9" cy="331.6" r="11"/></g><g data-seat><circle class="ocr-seat" cx="200.0" cy="340.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="152.1" cy="331.6" r="11"/></g><g data-seat><circle class="ocr-seat" cx="110.0" cy="307.2" r="11"/></g><g data-seat><circle class="ocr-seat" cx="78.8" cy="270.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="62.1" cy="224.3" r="11"/></g><g data-seat><circle class="ocr-seat" cx="62.1" cy="175.7" r="11"/></g><g data-seat><circle class="ocr-seat" cx="78.8" cy="130.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="110.0" cy="92.8" r="11"/></g><g data-seat><circle class="ocr-seat" cx="152.1" cy="68.4" r="11"/></g></g></svg></a>
+        <a class="expect-ring" href="before/" tabindex="-1"><svg class="ocr" data-circle-turn-order data-r="140" data-inward="60" viewBox="0 0 400 400" role="img" aria-label="The circle seen from above: the hosts in an inner ring with one seat left open, and the circle all around. Hands go up one by one at any moment, each numbered by its place in line; the circle turns to bring each woman in turn to the open seat, to speak."><circle class="ocr-band-out" cx="200" cy="200" r="172"/><circle class="ocr-band-in" cx="200" cy="200" r="104"/><defs><clipPath id="ocr-c"><circle cx="200" cy="200" r="46"/></clipPath></defs><image href="assets/centre-moons.webp" x="154" y="154" width="92" height="92" clip-path="url(#ocr-c)"/><circle cx="200" cy="200" r="46" fill="none" stroke="var(--gold)" stroke-opacity=".45" stroke-width="1"/><circle class="ocr-halo" data-halo cx="200" cy="120" r="28"/><circle class="ocr-open" cx="200" cy="120" r="14"/><circle class="ocr-hold" cx="280" cy="200" r="14"/><circle class="ocr-hold" cx="200" cy="280" r="14"/><circle class="ocr-hold" cx="120" cy="200" r="14"/><g data-ring><g data-seat><circle class="ocr-seat" cx="200.0" cy="60.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="247.9" cy="68.4" r="11"/></g><g data-seat><circle class="ocr-seat" cx="290.0" cy="92.8" r="11"/></g><g data-seat><circle class="ocr-seat" cx="321.2" cy="130.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="337.9" cy="175.7" r="11"/></g><g data-seat><circle class="ocr-seat" cx="337.9" cy="224.3" r="11"/></g><g data-seat><circle class="ocr-seat" cx="321.2" cy="270.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="290.0" cy="307.2" r="11"/></g><g data-seat><circle class="ocr-seat" cx="247.9" cy="331.6" r="11"/></g><g data-seat><circle class="ocr-seat" cx="200.0" cy="340.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="152.1" cy="331.6" r="11"/></g><g data-seat><circle class="ocr-seat" cx="110.0" cy="307.2" r="11"/></g><g data-seat><circle class="ocr-seat" cx="78.8" cy="270.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="62.1" cy="224.3" r="11"/></g><g data-seat><circle class="ocr-seat" cx="62.1" cy="175.7" r="11"/></g><g data-seat><circle class="ocr-seat" cx="78.8" cy="130.0" r="11"/></g><g data-seat><circle class="ocr-seat" cx="110.0" cy="92.8" r="11"/></g><g data-seat><circle class="ocr-seat" cx="152.1" cy="68.4" r="11"/></g></g></svg></a>
         <a class="button ghost" href="before/"><span>Before the circle</span>What to expect</a>
       </div>
     </div>
@@ -228,6 +230,6 @@
       <a href="https://mother-spirit.com">Mother Spirit</a>
     </nav>
   </footer>
-  <script src="assets/circle-turn-v1.js" defer></script>
+  <script src="assets/circle-turn-v2.js" defer></script>
 </body>
 </html>
