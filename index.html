@@ -71,6 +71,14 @@
     .moons { color: var(--gold); letter-spacing: .5em; font-size: 1.1rem; margin-right: -.5em; }
     .eyebrow { margin: 0; color: var(--gold); font-size: .75rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
     .eyebrow a { color: inherit; text-underline-offset: .25em; text-decoration-thickness: 1px; }
+    details.eyebrow summary { cursor: pointer; list-style: none; }
+    details.eyebrow summary::-webkit-details-marker { display: none; }
+    details.eyebrow summary u { text-underline-offset: .25em; text-decoration-thickness: 1px; }
+    details.eyebrow summary::after { content: " ▾"; }
+    details.eyebrow[open] summary::after { content: " ▴"; }
+    .kinds-note { margin: .8rem auto 0; max-width: 26rem; display: grid; gap: .55rem; color: var(--ink-soft); font-size: .95rem; font-weight: 400; letter-spacing: 0; text-transform: none; line-height: 1.5; }
+    .kinds-note p { margin: 0; }
+    .kinds-note b { color: var(--gold); font-weight: 600; }
     h1, h2 { font-family: var(--display); font-weight: 500; margin: 0; text-wrap: balance; }
     h1 { color: var(--wine); font-size: clamp(2.8rem, 7vw, 4.6rem); line-height: .98; letter-spacing: .04em; text-transform: uppercase; }
     h2 { font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.05; }
@@ -161,7 +169,13 @@
   <header class="hero">
     <div class="hero-text">
       <div class="moons" aria-hidden="true">☾ ◐ ● ◑ ☽</div>
-      <p class="eyebrow"><a href="https://mother-spirit.com/gatherings/#kinds">Sharing Circle · Paid Seat</a> · US$5 · online · 90 minutes</p>
+      <details class="eyebrow">
+        <summary><u>Sharing Circle · Paid Seat</u> · US$5 · online · 90 minutes</summary>
+        <div class="kinds-note">
+          <p><b>A Sharing Circle</b> gathers what each voice has lived. There is no presenting: the hosts open the circle, and experiences, questions and discoveries are shared in turn. About ninety minutes, by video.</p>
+          <p><b>A Paid Seat</b> has a set price, paid when booking. Limited seats; non-refundable and non-transferable.</p>
+        </div>
+      </details>
       <p class="tagline">Body Autonomy Through Direct Experience</p>
       <div class="rule" aria-hidden="true"></div>
       <p class="hosts"><span>Hosted by</span><a href="https://anaseahawk.com/">Ana Seahawk</a><br><a href="https://expansionhealing.ca/">Megan Macdonald</a><br><a href="https://fionagardner.org/">Fiona Gardner</a></p>
