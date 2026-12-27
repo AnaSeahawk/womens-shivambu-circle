@@ -124,6 +124,7 @@
     form { display: grid; gap: .7rem; margin-top: .6rem; }
     form[hidden] { display: none; }
     .letters-privacy { margin: -.4rem 0 0; color: var(--ink-soft); font-size: .88rem; }
+    .letters-privacy summary { width: fit-content; min-height: 1.75rem; cursor: pointer; list-style: none; } .letters-privacy summary::-webkit-details-marker { display: none; } .letters-privacy summary::after { content: " ▾"; } .letters-privacy[open] summary::after { content: " ▴"; }
     .fields { display: grid; grid-template-columns: 1fr 1fr auto; gap: .6rem; }
     input {
       width: 100%;
@@ -240,7 +241,7 @@
         </div>
       </form>
       <p data-letters-note aria-live="polite" hidden></p>
-      <p class="letters-privacy">The address goes to Kit, which sends the letters, and is used for nothing else. Every letter carries a link to leave.</p>
+      <details class="letters-privacy"><summary>Privacy</summary>The address goes to Kit, which sends the letters, and is used for nothing else. Every letter carries a link to leave.</details>
       <p class="soft">The circles held so far, each with its sky: <a href="journal/">The Soli Lunar Journal&nbsp;→</a></p>
       <p class="soft">Mother Spirit also holds a free community call, open to all. <a href="https://mother-spirit.com/gatherings/community-call/">The Community Call on mother-spirit.com&nbsp;→</a></p>
     </section>
