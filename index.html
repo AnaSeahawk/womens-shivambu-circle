@@ -122,6 +122,8 @@
     ul.agreements li::before { content: "✦"; position: absolute; left: 0; top: .1rem; color: var(--gold); font-size: .8rem; }
     .welcome { font-family: var(--display); font-style: italic; font-size: 1.35rem; color: var(--gold); line-height: 1.4; }
     form { display: grid; gap: .7rem; margin-top: .6rem; }
+    form[hidden] { display: none; }
+    .letters-privacy { margin: -.4rem 0 0; color: var(--ink-soft); font-size: .88rem; }
     .fields { display: grid; grid-template-columns: 1fr 1fr auto; gap: .6rem; }
     input {
       width: 100%;
@@ -228,15 +230,17 @@
     <section class="shell" id="future">
       <h2>Circles are set one at a time.</h2>
       <p class="soft">Leave an email to hear when the next one is announced.</p>
-      <form action="https://app.kit.com/forms/10224695/subscriptions" method="post">
+      <form action="https://app.kit.com/forms/10224695/subscriptions" method="post" data-letters>
         <div class="fields">
           <label class="visually-hidden" for="email">Email address</label>
-          <input id="email" name="email_address" type="email" placeholder="your email" required>
-          <label class="visually-hidden" for="name">First name</label>
-          <input id="name" name="fields[first_name]" type="text" placeholder="first name">
+          <input id="email" name="email_address" type="email" placeholder="your email" autocomplete="email" required>
+          <label class="visually-hidden" for="name">First name, optional</label>
+          <input id="name" name="fields[first_name]" type="text" placeholder="first name (optional)" autocomplete="given-name">
           <button class="button" type="submit">Keep me posted</button>
         </div>
       </form>
+      <p data-letters-note aria-live="polite" hidden></p>
+      <p class="letters-privacy">The address goes to Kit, which sends the letters, and is used for nothing else. Every letter carries a link to leave.</p>
       <p class="soft">The circles held so far, each with its sky: <a href="journal/">The Soli Lunar Journal&nbsp;→</a></p>
       <p class="soft">Mother Spirit also holds a free community call, open to all. <a href="https://mother-spirit.com/gatherings/community-call/">The Community Call on mother-spirit.com&nbsp;→</a></p>
     </section>
@@ -249,5 +253,6 @@
     </nav>
   </footer>
   <script src="assets/circle-turn-v2.js" defer></script>
+  <script src="assets/letters-signup-v1.js" defer></script>
 </body>
 </html>
