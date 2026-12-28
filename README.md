@@ -2,7 +2,7 @@
 
 *Body autonomy through direct experience.*
 
-The site of the Women's Śivāmbu Circle, held together by Ana Seahawk, Fiona Gardner and Megan Macdonald.
+The site of the Women's Śivāmbu Circle, held together by Ana Seahawk, Megan Macdonald and Fiona Gardner.
 
 Live at <https://circle.mother-spirit.com/>.
 
